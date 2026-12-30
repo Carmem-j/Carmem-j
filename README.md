@@ -26,6 +26,10 @@ Projeto focado na otimização da navegação temporal e espacial em ambientes c
 
 Substituição de widgets de gráficos temporais legados (foco em fracking) por uma estrutura modular integrada à plataforma principal. A solução devolveu a autonomia para o usuário final, eliminando a dependência de cientistas de dados para edições de código, e gerou uma redução de 40% no espaço vertical de tela em KPIs críticos.
 
+🧩 Skills de design
+
+documentar-design: skill para o Claude que documenta fluxos e protótipos em casos, com regras, textos e acessibilidade ao lado das telas.
+
 🌍 Impacto no Mercado
 
 Ao longo da minha carreira, arquitetei soluções que geraram valor para grandes players globais, incluindo:
