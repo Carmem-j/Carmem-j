@@ -40,12 +40,10 @@ components/
   header.html           Sticky nav + PT/EN switch + mobile hamburger menu — always in DOM, NOT inside #app
   hero.html             Section id="top"
   impact.html           Sectors chips + 4 stats
-  projects.html         Section id="projetos" — 4 case cards (order: case-4, case-3, case-2, case-1)
+  projects.html         Section id="projetos" — 2 case cards (order: case-2, case-1)
   about.html            Section id="sobre"
   case-1.html           Case study page (Data Navigation), replaces #app via HTMX
   case-2.html           Case study page (No-Code ROI), replaces #app via HTMX
-  case-3.html           Case study page (Systemic UX, healthcare), replaces #app via HTMX
-  case-4.html           Case study page (menu accessibility diagnosis), replaces #app via HTMX
   footer.html           Section id="contato" (CTA, e-mail, resume) + footer — always in DOM, NOT inside #app
 images/                 avatar.png (hero), avatar-96.png (logo), profile.jpg (about), og-image.jpg (social thumbnail), case images
 files/                  Resume PDFs (pt/eng)
@@ -53,7 +51,7 @@ files/                  Resume PDFs (pt/eng)
 
 ### Case page template
 
-Each `case-N.html` is a `<main id="main-content">` with: back link, kicker + h1 + lead, `.case-art` (same SVG as the card), `.case-meta` (4 items), `.disclaimer` (aligned to the right via `margin-left:auto`), `.case-body` (sticky `.toc` filled by `buildToc()` from each `section.cs > h2` + `.case-content` sections), `.next` link to the next case (order 4 → 3 → 2 → 1 → 4) and `.case-cta`.
+Each `case-N.html` is a `<main id="main-content">` with: back link, kicker + h1 + lead, `.case-art` (same SVG as the card), `.case-meta` (4 items), `.disclaimer` (aligned to the right via `margin-left:auto`), `.case-body` (sticky `.toc` filled by `buildToc()` from each `section.cs > h2` + `.case-content` sections), `.next` link to the next case (order 2 → 1 → 2) and `.case-cta`.
 
 ---
 
@@ -96,7 +94,7 @@ Each `case-N.html` is a `<main id="main-content">` with: back link, kicker + h1 
 - All sections scroll in one page: `#top` (hero) → `#projetos` → `#sobre` → `#contato`
 - Anchor links work directly via `href="#id"` or `navigateTo('id')`
 
-### Case view (case-1 to case-4)
+### Case view (case-1 and case-2)
 
 - Triggered by buttons in `projects.html` with `hx-target="#app" hx-swap="innerHTML"`
 - Replaces entire `#app` content — hero, impact, projects, and about disappear
